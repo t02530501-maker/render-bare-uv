@@ -1,0 +1,17 @@
+{
+  "name": "netveil-bare-server",
+  "version": "1.0.0",
+  "description": "NetVeil — Bare Server backend for Ultraviolet proxy",
+  "type": "module",
+  "main": "bare-server.js",
+  "scripts": {
+    "start": "node bare-server.js",
+    "dev": "node --watch bare-server.js"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "^2.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
